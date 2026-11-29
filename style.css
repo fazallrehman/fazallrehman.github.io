@@ -389,8 +389,8 @@ main {
 }
 .skill-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
 }
 .skill-grid article,
 .cert-grid article,
@@ -399,6 +399,38 @@ main {
   border: 1px solid #e7edf3;
   padding: 20px;
   border-radius: 4px;
+}
+.skill-grid article {
+  border-top: 3px solid #1768ac;
+}
+.skill-grid h3 {
+  font-size: 15px;
+  line-height: 1.35;
+}
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+.skill-tags span {
+  display: inline-block;
+  padding: 4px 9px;
+  border: 1px solid #dbe7f2;
+  border-radius: 999px;
+  background: #eef4fa;
+  color: #3f5a73;
+  font-size: 11px;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+.skill-grid .skill-note {
+  margin: 4px 0 0;
+  color: #1768ac;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
 }
 .publication {
   border-left: 3px solid #1768ac;

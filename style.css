@@ -415,6 +415,7 @@ main {
 }
 .skill-tags span {
   display: inline-block;
+  max-width: 100%;
   padding: 4px 9px;
   border: 1px solid #dbe7f2;
   border-radius: 999px;
@@ -422,7 +423,6 @@ main {
   color: #3f5a73;
   font-size: 11px;
   line-height: 1.35;
-  white-space: nowrap;
 }
 .skill-grid .skill-note {
   margin: 4px 0 0;
